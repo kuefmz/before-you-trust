@@ -198,7 +198,7 @@ export default function AboutPage() {
             </p>
           </div>
           <div className="community-cta__actions">
-            <Link className="button button--primary" href="/">
+            <Link className="button button--primary" href="/check-person#search">
               Start a search
             </Link>
             <Link className="button button--ghost" href="/share-your-story">

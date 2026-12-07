@@ -1,19 +1,25 @@
 # Before You Trust
 
-> Before You Trust is a public-web research assistant that helps users verify a person's public online footprint, confirm the correct identity, review public claims, and inspect original sources before placing meaningful trust.
+> Before You Trust helps people use public sources to research companies, online stores, and personal web footprints.
 
-Canonical site: https://beforeyoutrust.org
-Last reviewed: 2026-09-02
+## Research tools
 
-## Primary pages
+- [Check a company or online store](https://beforeyoutrust.org/): Look up a business by name and website and review public registry, review, news, and complaint leads.
+- [Look up a person](https://beforeyoutrust.org/check-person): Confirm the intended identity and review original public sources.
+- [How it works](https://beforeyoutrust.org/how-it-works): Learn how public results are collected and interpreted.
 
-- Home and search interface: https://beforeyoutrust.org/#search
-- How it works: https://beforeyoutrust.org/how-it-works
-- About: https://beforeyoutrust.org/about
-- Check a company or online shop: https://beforeyoutrust.org/check-company
-- Acceptable use: https://beforeyoutrust.org/acceptable-use
-- Privacy: https://beforeyoutrust.org/privacy
-- Terms: https://beforeyoutrust.org/terms
+## Background check guides
+
+- [Background check guides](https://beforeyoutrust.org/blog): Browse practical due-diligence use cases.
+- [How to check if an online store is legitimate](https://beforeyoutrust.org/blog/check-if-an-online-store-is-legitimate): Check the domain, seller details, reviews, and return process.
+- [How to background check a supplier before paying a deposit](https://beforeyoutrust.org/blog/background-check-a-supplier-before-paying-a-deposit): Verify legal identity, claims, references, and payment instructions.
+
+## Site policies
+
+- [About](https://beforeyoutrust.org/about)
+- [Acceptable use](https://beforeyoutrust.org/acceptable-use)
+- [Privacy](https://beforeyoutrust.org/privacy)
+- [Terms](https://beforeyoutrust.org/terms)
 
 ## What the service does
 

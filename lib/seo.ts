@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const SITE_NAME = "Before You Trust";
 export const SITE_DESCRIPTION =
-  "Research a person's public web footprint, confirm the right identity, verify claims, and review original sources before placing meaningful trust.";
+  "Research a company or online shop before you buy. Review public business records, independent reviews, news and complaint leads in one place.";
 export const PRODUCTION_SITE_URL = "https://beforeyoutrust.org";
 
 export function configuredSiteUrl(): string | undefined {
@@ -39,11 +39,13 @@ export function pageMetadata({
   description,
   path,
   index = true,
+  type = "website",
 }: {
   title: string;
   description: string;
   path: string;
   index?: boolean;
+  type?: "website" | "article";
 }): Metadata {
   const canonical = canonicalUrl(path);
   const shouldIndex = index && indexingEnabled();
@@ -67,7 +69,7 @@ export function pageMetadata({
       title,
       description,
       siteName: SITE_NAME,
-      type: "website",
+      type,
       url: canonical,
     },
     twitter: {

@@ -1,5 +1,7 @@
 # Before You Trust
 
+[Visit Before You Trust](https://www.beforeyoutrust.org/).
+
 **Know what the internet already knows.**
 
 Before You Trust is an evidence-first public-web research tool. It searches public sources, helps users separate likely identities from namesakes, and builds a sourced Trust Brief without assigning a simplistic “trust” or “danger” score.

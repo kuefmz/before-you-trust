@@ -28,7 +28,7 @@ const gtmId =
 export const metadata: Metadata = {
   metadataBase: siteUrl ? new URL(siteUrl) : undefined,
   title: {
-    default: "Before You Trust — Verify Someone's Public Web Footprint",
+    default: "Before You Trust — Check a Company or Online Shop",
     template: "%s | Before You Trust",
   },
   description: SITE_DESCRIPTION,
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     follow: indexingEnabled(),
   },
   openGraph: {
-    title: "Before You Trust — Verify Someone's Public Web Footprint",
+    title: "Before You Trust — Check a Company or Online Shop",
     description: SITE_DESCRIPTION,
     siteName: SITE_NAME,
     type: "website",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Before You Trust — Verify Someone's Public Web Footprint",
+    title: "Before You Trust — Check a Company or Online Shop",
     description: SITE_DESCRIPTION,
   },
 };
@@ -65,8 +65,9 @@ export default function RootLayout({
               <span>Before You Trust</span>
             </Link>
             <nav aria-label="Primary navigation" className="desktop-nav">
-              <Link href="/#search">Look up a person</Link>
-              <Link href="/check-company">Check a company</Link>
+              <Link href="/#company-search">Check a company</Link>
+              <Link href="/check-person#search">Look up a person</Link>
+              <Link href="/blog">Blog</Link>
               <Link href="/how-it-works">How it works</Link>
               <Link href="/about">About</Link>
               <Link href="/share-your-story">Share your story</Link>
@@ -90,7 +91,8 @@ export default function RootLayout({
               </div>
               <div className="footer-links">
                 <Link href="/about">About</Link>
-                <Link href="/check-company">Check a company</Link>
+                <Link href="/#company-search">Check a company</Link>
+                <Link href="/blog">Blog</Link>
                 <Link href="/share-your-story">Share your story</Link>
                 <Link href="/privacy">Privacy</Link>
                 <Link href="/terms">Terms</Link>

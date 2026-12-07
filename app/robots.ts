@@ -4,6 +4,7 @@ import {
   canonicalUrl,
   configuredSiteUrl,
   indexingEnabled,
+  PRODUCTION_SITE_URL,
 } from "@/lib/seo";
 
 const PRIVATE_PATHS = ["/api/", "/report"];
@@ -11,6 +12,7 @@ const PRIVATE_PATHS = ["/api/", "/report"];
 export default function robots(): MetadataRoute.Robots {
   const base = configuredSiteUrl();
   const canIndex = indexingEnabled();
+  const sitemap = canonicalUrl("/sitemap.xml") ?? `${PRODUCTION_SITE_URL}/sitemap.xml`;
 
   if (!canIndex) {
     return {
@@ -18,7 +20,7 @@ export default function robots(): MetadataRoute.Robots {
         userAgent: "*",
         disallow: "/",
       },
-      sitemap: canonicalUrl("/sitemap.xml"),
+      sitemap,
       host: base,
     };
   }
@@ -29,7 +31,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: PRIVATE_PATHS,
     },
-    sitemap: canonicalUrl("/sitemap.xml"),
+    sitemap,
     host: base,
   };
 }

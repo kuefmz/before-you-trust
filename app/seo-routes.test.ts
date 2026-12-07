@@ -29,12 +29,15 @@ describe("crawl discovery routes", () => {
   it("keeps the sitemap populated even when indexing is disabled", () => {
     const entries = sitemap();
 
-    expect(entries).toHaveLength(7);
+    expect(entries).toHaveLength(10);
     expect(entries.map((entry) => entry.url)).toEqual([
       "https://beforeyoutrust.org/",
       "https://beforeyoutrust.org/how-it-works",
       "https://beforeyoutrust.org/about",
-      "https://beforeyoutrust.org/check-company",
+      "https://beforeyoutrust.org/check-person",
+      "https://beforeyoutrust.org/blog",
+      "https://beforeyoutrust.org/blog/check-if-an-online-store-is-legitimate",
+      "https://beforeyoutrust.org/blog/background-check-a-supplier-before-paying-a-deposit",
       "https://beforeyoutrust.org/acceptable-use",
       "https://beforeyoutrust.org/privacy",
       "https://beforeyoutrust.org/terms",
@@ -46,7 +49,7 @@ describe("crawl discovery routes", () => {
 
     const entries = sitemap();
 
-    expect(entries).toHaveLength(7);
+    expect(entries).toHaveLength(10);
     expect(entries[0]?.url).toBe("https://beforeyoutrust.org/");
   });
 

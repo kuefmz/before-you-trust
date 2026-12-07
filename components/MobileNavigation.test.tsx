@@ -29,7 +29,7 @@ describe("MobileNavigation", () => {
     ).toBeVisible();
     expect(
       screen.getByRole("link", { name: "Look up a person" }),
-    ).toHaveAttribute("href", "/#search");
+    ).toHaveAttribute("href", "/check-person#search");
     expect(toggle).toHaveAttribute("aria-expanded", "true");
 
     await user.keyboard("{Escape}");

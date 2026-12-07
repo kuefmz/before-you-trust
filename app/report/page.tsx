@@ -14,7 +14,7 @@ export default function ReportPage() {
         Reports currently live only in the browser session that created them.
         This avoids creating an indexed database of searches about people.
       </p>
-      <Link className="button button--primary" href="/">
+      <Link className="button button--primary" href="/check-person#search">
         Start a new search
       </Link>
     </div>

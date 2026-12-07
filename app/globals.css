@@ -2161,3 +2161,13 @@ select:focus-visible {
     padding: 56px 0 72px;
   }
 }
+
+.blog-post a,
+.blog-cta a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.blog-section {
+  margin-bottom: 1.5rem;
+}

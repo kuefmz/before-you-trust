@@ -50,11 +50,14 @@ export function MobileNavigation({ supportUrl }: { supportUrl?: string }) {
         id="mobile-primary-navigation"
       >
         <nav aria-label="Mobile primary navigation">
-          <Link href="/#search" onClick={close}>
+          <Link href="/#company-search" onClick={close}>
+            Check a company
+          </Link>
+          <Link href="/check-person#search" onClick={close}>
             Look up a person
           </Link>
-          <Link href="/check-company" onClick={close}>
-            Check a company
+          <Link href="/blog" onClick={close}>
+            Blog
           </Link>
           <Link href="/how-it-works" onClick={close}>
             How it works

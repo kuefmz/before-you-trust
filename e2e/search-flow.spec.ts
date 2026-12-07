@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test("runs the complete lifecycle with the founder benchmark name", async ({
   page,
 }) => {
-  await page.goto("/");
+  await page.goto("/check-person");
   await page.screenshot({ path: "lifecycle-01-search.png", fullPage: true });
 
   await page.getByLabel("Full name *").fill("Jenifer Tabita Ciuciu-Kiss");
@@ -59,7 +59,7 @@ test("runs the complete lifecycle with the founder benchmark name", async ({
 });
 
 test("requires responsible-use confirmation", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/check-person");
   await page.getByLabel("Full name *").fill("Jane Unique-Surname");
   await page.getByRole("button", { name: "Search the public web →" }).click();
   await expect(page.locator(".error-banner[role='alert']")).toContainText(

@@ -22,7 +22,7 @@
     "smoke:report-email": "node scripts/report-email-smoke.mjs"
   },
   "dependencies": {
-    "next": "15.5.24",
+    "next": "15.5.29",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "@aws-sdk/client-ssm": "3.1121.0"
@@ -40,7 +40,7 @@
     "@vitejs/plugin-react": "6.1.1",
     "@vitest/coverage-v8": "4.1.11",
     "eslint": "9.39.2",
-    "eslint-config-next": "15.5.24",
+    "eslint-config-next": "15.5.29",
     "jsdom": "30.0.1",
     "typescript": "6.0.2",
     "vitest": "4.1.11"
